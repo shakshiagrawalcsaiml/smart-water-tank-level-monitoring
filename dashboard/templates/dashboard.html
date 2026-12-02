@@ -17,12 +17,15 @@
     <aside class="sidebar">
         <h2>💧 Smart Water</h2>
 
-        <nav>
-            <a href="#overview" class="active">Dashboard</a>
-            <a href="#tank-section">Tank Monitor</a>
-            <a href="#analytics">Analytics</a>
-            <a href="#alerts-section">Alerts</a>
-        </nav>
+        <nav class="sidebar-nav">
+    <a href="{{ url_for('dashboard') }}">Dashboard</a>
+
+    <a href="{{ url_for('tank_monitor') }}">Tank Monitor</a>
+
+    <a href="{{ url_for('analytics') }}">Analytics</a>
+
+    <a href="{{ url_for('alerts') }}">Alerts</a>
+</nav>
 
         <div class="sidebar-footer">
             IoT Monitoring System
